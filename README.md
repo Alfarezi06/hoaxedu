@@ -1,11 +1,14 @@
-# HoaxEdu deploy package
+# HoaxEdu
 
-Contents for the public `Alfarezi06/hoaxedu` repository:
+HoaxEdu is a Flask site for digital literacy lessons, quizzes, and information analysis.
 
-- `hoaxedu-source.zip` — cleaned Flask project (no `.venv`, local database, or `.env`)
-- `build.py` — safely unpacks the source and installs its dependencies
-- `render.yaml` and `requirements.txt` — Render Blueprint configuration
+## Deploy on Render
 
-On GitHub, upload these files to the repository root and commit them. Then, in Render, choose **New > Blueprint**, connect `Alfarezi06/hoaxedu`, and apply the `hoaxedu` service. Render will provide an `onrender.com` URL when deployment completes.
+1. Sign in to Render with GitHub.
+2. Choose **New > Blueprint** and connect this repository.
+3. Review the `hoaxedu` service from `render.yaml` and choose **Apply**.
+4. Render will provide the public `onrender.com` address after the build succeeds.
 
-The public copy disables shared analysis and quiz histories. Render's free service sleeps after 15 idle minutes and can take about a minute to wake on the next visit.
+The public instance does not store or display shared analysis or quiz histories. Render's free service sleeps after 15 minutes without traffic; its next visit can take about a minute to wake.
+
+The app source is kept in `hoaxedu-source.zip`; `build.py` extracts it and installs the app dependencies during deployment.
